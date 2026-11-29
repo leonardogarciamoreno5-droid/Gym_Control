@@ -1,0 +1,8 @@
+# Compilados y archivos generados por NetBeans / Java
+build/
+dist/
+*.class
+nbproject/private/
+*.log
+*.zip
+*.mp4
