@@ -14,10 +14,10 @@ Sistema de escritorio desarrollado en **Java (NetBeans)** con base de datos **My
 | Nombre | Matrícula |
 |---|---|
 | Leonardo García Moreno | 230104 |
-| Daniel Obed López Pérez | |
-| Alejandro Herrera Chanona | |
-| José Antonio Hernández Argüelles | |
-| Avik Núñez Lafon | |
+| Daniel Obed López Pérez | 210118 |
+| Alejandro Herrera Chanona | 173531 |
+| José Antonio Hernández Argüelles | 184134 |
+| Avik Núñez Lafon | 191100 |
 
 ## Justificación del Uso de GitFlow
 Para el desarrollo y control de versiones de **Gym_Control** se eligió **GitFlow** frente a otros flujos de trabajo (*Feature-based* y *Trunk-based*):
